@@ -5,7 +5,7 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:13:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:51:09 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -180,6 +180,14 @@
       <guid isPermaLink="false">cag:125830</guid>
       <pubDate>Thu, 03 Sep 2026 12:00:00 GMT</pubDate>
       <description>audit · 2026</description>
+    </item>
+    <item>
+      <title>Report of the Comptroller and Auditor General of India for the period ended March 2023 Government of Himachal Pradesh Report No. 1 of 2026 (Composite Audit Report)</title>
+      <link>https://cag.gov.in/en/audit-report/details/125850</link>
+      <guid isPermaLink="false">cag:125850</guid>
+      <pubDate>Thu, 03 Sep 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
     </item>
     <item>
       <title>Report of the Comptroller and Auditor General of India for the period ended March 2024 Government of Himachal Pradesh Report No. 3 of 2026 (Compliance Audit Report)</title>
@@ -393,14 +401,6 @@
       <title>Report of the Comptroller and Auditor General of India for the period ended March 2024, Union Government, Department of Revenue (Indirect Taxes-Goods and Services Tax), Report No.20 of 2026 (Compliance Audit-Civil)</title>
       <link>https://cag.gov.in/en/audit-report/details/125940</link>
       <guid isPermaLink="false">cag:125940</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Union audit · 2026</description>
-      <category>Union</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India for the year ended March 2023 -Union Government – Central Autonomous Bodies - Report No. 9 of 2026 (Compliance Audit - Civil)</title>
-      <link>https://cag.gov.in/en/audit-report/details/125942</link>
-      <guid isPermaLink="false">cag:125942</guid>
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>Union audit · 2026</description>
       <category>Union</category>

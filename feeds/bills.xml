@@ -5,9 +5,36 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Bills introduced in Parliament. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:13:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:51:09 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/bills.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20UNION11302026124532PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:160:2026</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
+      <category>Government</category>
+      <category>HOME AFFAIRS</category>
+    </item>
+    <item>
+      <title>THE DELIMITATION (SECOND) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20DELI11302026124247PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:159:2026</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Government</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
+    <item>
+      <title>THE CONSTITUTION (ONE HUNDRED AND THIRTY-SECOND AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro11302026123910PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:158:2026</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Government</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
     <item>
       <title>THE NATIONAL CO-OPERATIVE DEVELOPMENT CORPORATION (AMENDMENT) BILL, 2026</title>
       <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20the%20national%20ENG810202612012PM.pdf?source=legislation</link>
@@ -430,33 +457,6 @@
       <description>Private Member · introduced in Rajya Sabha · HOME AFFAIRS</description>
       <category>Private Member</category>
       <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>The Food Safety and Standards (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/20212202645527PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XI:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HEALTH AND FAMILY WELFARE</description>
-      <category>Private Member</category>
-      <category>HEALTH AND FAMILY WELFARE</category>
-    </item>
-    <item>
-      <title>The Medical Gases (Quality, Safety and Regulation) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/23212202645629PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:X:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HEALTH AND FAMILY WELFARE</description>
-      <category>Private Member</category>
-      <category>HEALTH AND FAMILY WELFARE</category>
-    </item>
-    <item>
-      <title>The Online Matrimonial and Dating Services (Promotion and Regulation) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/22212202645608PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:VIII:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
-      <category>Private Member</category>
-      <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
     </item>
   </channel>
 </rss>
