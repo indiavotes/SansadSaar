@@ -26,9 +26,13 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'feeds');
 
 const APP = 'https://www.indiavotes.com/sansadsaar';
-const DATA = 'https://data.indiavotes.com/';
-const PROC = 'https://proceedings.indiavotes.com/';
-const GAZ  = 'https://gazettes.indiavotes.com/';
+// Read the data from the public GitHub repos, not the *.indiavotes.com hosts: Cloudflare answers
+// GitHub-hosted runners with 403 on those hosts (drsc, debates and gazettes feeds failed from
+// 21 Nov to 3 Dec 2026), and builds read from GitHub by decision (22 Nov 2026). Same files.
+const RAW = 'https://raw.githubusercontent.com/indiavotes';
+const DATA = `${RAW}/parliamentwatch-data/main/docs/`;
+const PROC = `${RAW}/sansadsaar-proceedings-data/main/docs/`;
+const GAZ  = `${RAW}/sansadsaar-gazettes/main/docs/`;
 
 const ITEMS_PER_FEED = 50;
 
