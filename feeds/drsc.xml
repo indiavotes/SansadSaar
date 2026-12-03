@@ -5,9 +5,25 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Department-Related Standing Committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 21 Nov 2026 03:15:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:38:50 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/drsc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Thirteenth Report (Hindi and English versions) on Action Taken by the Government on the Observations / Recommendations contained in the Eleventh Report on  &apos;Demands for Grants&apos; (2026-27) of the Ministry of Jal Shakti - Department of Water Resources, River Development &amp; Ganga Rejuvenation.</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Water%20Resources/18_Water_Resources_13.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:water_resources|18|13</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Water Resources · Report No. 13 · 18th Lok Sabha</description>
+      <category>Water Resources</category>
+    </item>
+    <item>
+      <title>Twelfth Report (Hindi and English versions) on Action Taken by the Government on the Observations / Recommendations contained in the Tenth Report on  &apos;Demands for Grants&apos; (2026-27) of the Ministry of Jal Shakti - Department of Drinking Water and Sanitation. </title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Water%20Resources/18_Water_Resources_12.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:water_resources|18|12</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Water Resources · Report No. 12 · 18th Lok Sabha</description>
+      <category>Water Resources</category>
+    </item>
     <item>
       <title>Twenty-ninth report on &apos;&apos;KABIL: India&apos;&apos;s quest for Global Critical Minerals&apos;&apos; pertaining to the Ministry of Mines</title>
       <link>https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_29.pdf?source=app</link>
@@ -390,22 +406,6 @@
       <guid isPermaLink="false">drsc:communications|18|33</guid>
       <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
       <description>Communications and Information Technology · Report No. 33 · 18th Lok Sabha</description>
-      <category>Communications and Information Technology</category>
-    </item>
-    <item>
-      <title>Thirty- second Report on the Subject ‘Review of the performance of schemes/projects under Digital Bharat Nidhi (DBN) implemented by Public and Private Sector’ relating to the Ministry of Communications (Department of Telecommunications).</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Communications%20and%20Information%20Technology/18_Communications_and_Information_Technology_32.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:communications|18|32</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Communications and Information Technology · Report No. 32 · 18th Lok Sabha</description>
-      <category>Communications and Information Technology</category>
-    </item>
-    <item>
-      <title>Thirty- first Report on Action Taken by the Government on the Observations/Recommendations of the Committee contained in their Twenty- fourth Report (18th Lok Sabha) on “Demands for Grants (2026-27)” relating to the Ministry of Electronics and Information Technology.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Communications%20and%20Information%20Technology/18_Communications_and_Information_Technology_31.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:communications|18|31</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Communications and Information Technology · Report No. 31 · 18th Lok Sabha</description>
       <category>Communications and Information Technology</category>
     </item>
   </channel>
