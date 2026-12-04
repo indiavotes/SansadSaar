@@ -5,9 +5,33 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Department-Related Standing Committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:38:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:31:54 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/drsc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Thirtieth Report on &apos;Role of Coal and Lignite Companies towards Aatmanirbhar Bharat&apos; pertaining to Ministry of Coal</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_30.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:coal|18|30</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Coal, Mines and Steel · Report No. 30 · 18th Lok Sabha</description>
+      <category>Coal, Mines and Steel</category>
+    </item>
+    <item>
+      <title>Report on Action Taken by the Government on Observations/Recommendations contained in the Eleventh Report &quot;Demands for Grants (2026-27) of the Ministry of Power&quot;.</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Energy/18_Energy_14.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:energy|18|14</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Energy · Report No. 14 · 18th Lok Sabha</description>
+      <category>Energy</category>
+    </item>
+    <item>
+      <title>Thirteenth Report of the Standing Committee on Housing and Urban Affairs (2025-26) on the subject, ‘Census Criteria for Defining Urban Areas’.</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Housing%20and%20Urban%20Affairs/18_Housing_and_Urban_Affairs_13.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:housing|18|13</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Housing and Urban Affairs · Report No. 13 · 18th Lok Sabha</description>
+      <category>Housing and Urban Affairs</category>
+    </item>
     <item>
       <title>Thirteenth Report (Hindi and English versions) on Action Taken by the Government on the Observations / Recommendations contained in the Eleventh Report on  &apos;Demands for Grants&apos; (2026-27) of the Ministry of Jal Shakti - Department of Water Resources, River Development &amp; Ganga Rejuvenation.</title>
       <link>https://sansad.in/getFile/app/lsscommittee/Water%20Resources/18_Water_Resources_13.pdf?source=app</link>
@@ -383,30 +407,6 @@
       <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
       <description>Chemicals &amp; Fertilizers · Report No. 29 · 18th Lok Sabha</description>
       <category>Chemicals &amp; Fertilizers</category>
-    </item>
-    <item>
-      <title>Twenty-Eighth Report on the subject ‘Alignment of logistics for efficient fertilizer movement and availability at affordable prices during peak season and steps taken to curb forced Bundling of unnecessary boosters with essential fertilizers’ pertaining to the Ministry of Chemicals and Fertilizers, Department of Fertilizers.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Chemicals%20&amp;%20Fertilizers/18_Chemicals_And_Fertilizers_28.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:chemicals|18|28</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Chemicals &amp; Fertilizers · Report No. 28 · 18th Lok Sabha</description>
-      <category>Chemicals &amp; Fertilizers</category>
-    </item>
-    <item>
-      <title>Thirty- fourth Report on Action Taken by the Government on the Observations/Recommendations of the Committee contained in their Twenty- sixth Report (18th Lok Sabha) on “Demands for Grants (2026-27)” relating to the Ministry of Information and Broadcasting.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Communications%20and%20Information%20Technology/18_Communications_and_Information_Technology_34.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:communications|18|34</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Communications and Information Technology · Report No. 34 · 18th Lok Sabha</description>
-      <category>Communications and Information Technology</category>
-    </item>
-    <item>
-      <title>Thirty- third Report on Action Taken by the Government on the Observations/Recommendations of the Committee contained in their Twenty- third Report (18th Lok Sabha) on “Demands for Grants (2026-27)” relating to the Ministry of Communications (Department of Telecommunications).</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Communications%20and%20Information%20Technology/18_Communications_and_Information_Technology_33.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:communications|18|33</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Communications and Information Technology · Report No. 33 · 18th Lok Sabha</description>
-      <category>Communications and Information Technology</category>
     </item>
   </channel>
 </rss>

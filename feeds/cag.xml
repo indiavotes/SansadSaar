@@ -5,9 +5,17 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:38:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:31:54 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Report No. 03 of 2026 Audit Report (Civil) on IT Audit of CFMS - Government of Bihar</title>
+      <link>https://cag.gov.in/en/audit-report/details/125596</link>
+      <guid isPermaLink="false">cag:125596</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
     <item>
       <title>Report 4 of 2026 Government of Union Territory of Jammu and Kashmir Report No. 4 of 2026 (Composite Audit Report-Civil) :Report of the Comptroller and Auditor General of India for the period ended March 2024</title>
       <link>https://cag.gov.in/en/audit-report/details/126517</link>
@@ -393,14 +401,6 @@
       <title>Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union Government (Department of Revenue – Direct Taxes)</title>
       <link>https://cag.gov.in/en/audit-report/details/125842</link>
       <guid isPermaLink="false">cag:125842</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Union audit · 2026</description>
-      <category>Union</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India for the period ended March 2024, Union Government, Department of Revenue (Indirect Taxes-Goods and Services Tax), Report No.20 of 2026 (Compliance Audit-Civil)</title>
-      <link>https://cag.gov.in/en/audit-report/details/125940</link>
-      <guid isPermaLink="false">cag:125940</guid>
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>Union audit · 2026</description>
       <category>Union</category>
