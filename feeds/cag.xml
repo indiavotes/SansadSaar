@@ -5,7 +5,7 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:31:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:06:57 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,14 @@
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
+    </item>
+    <item>
+      <title>Report No 12 of 2026 - Performance Audit Report on ‘Capacity expansion of Hydro CPSEs namely NHPC, SJVN, THDC, NTPC and NEEPCO’</title>
+      <link>https://cag.gov.in/en/audit-report/details/125861</link>
+      <guid isPermaLink="false">cag:125861</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Union audit · 2026</description>
+      <category>Union</category>
     </item>
     <item>
       <title>Report 4 of 2026 Government of Union Territory of Jammu and Kashmir Report No. 4 of 2026 (Composite Audit Report-Civil) :Report of the Comptroller and Auditor General of India for the period ended March 2024</title>
@@ -393,14 +401,6 @@
       <title>Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (Department of Revenue – Direct Taxes)</title>
       <link>https://cag.gov.in/en/audit-report/details/125840</link>
       <guid isPermaLink="false">cag:125840</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Union audit · 2026</description>
-      <category>Union</category>
-    </item>
-    <item>
-      <title>Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union Government (Department of Revenue – Direct Taxes)</title>
-      <link>https://cag.gov.in/en/audit-report/details/125842</link>
-      <guid isPermaLink="false">cag:125842</guid>
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>Union audit · 2026</description>
       <category>Union</category>
