@@ -5,9 +5,17 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:13:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:37:11 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities to 110 villages by Bengaluru Water Supply and Sewerage Board - Government of Karnataka Report No. 5 of 2026 (Performance Audit – Civil)</title>
+      <link>https://cag.gov.in/en/audit-report/details/125868</link>
+      <guid isPermaLink="false">cag:125868</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
     <item>
       <title>Report No. 03 of 2026 Audit Report (Civil) on IT Audit of CFMS - Government of Bihar</title>
       <link>https://cag.gov.in/en/audit-report/details/125596</link>
@@ -21,6 +29,14 @@
       <link>https://cag.gov.in/en/audit-report/details/125861</link>
       <guid isPermaLink="false">cag:125861</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Union audit · 2026</description>
+      <category>Union</category>
+    </item>
+    <item>
+      <title>Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 Union Government Finance and Communication Report No. 35 of 2026 (Compliance Audit)</title>
+      <link>https://cag.gov.in/en/audit-report/details/125867</link>
+      <guid isPermaLink="false">cag:125867</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <description>Union audit · 2026</description>
       <category>Union</category>
     </item>
@@ -385,22 +401,6 @@
       <title>Report of the Comptroller and Auditor General of India on State Finances for the year 2024-2025 (Government of Rajasthan) (Report No. 05 of the year 2026)</title>
       <link>https://cag.gov.in/en/audit-report/details/126063</link>
       <guid isPermaLink="false">cag:126063</guid>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Implementation of Mahatma Gandhi National Rural Employment Guarantee Act in Rajasthan (Report No.2 of the year 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126077</link>
-      <guid isPermaLink="false">cag:126077</guid>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Performance Audit on “Road Safety System in Rajasthan” for the year ended March 2025 - Government of Rajasthan (Report No. 1 of the year 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126097</link>
-      <guid isPermaLink="false">cag:126097</guid>
       <pubDate>Fri, 21 Aug 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
