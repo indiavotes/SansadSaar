@@ -5,23 +5,41 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Starred and unstarred questions. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:56:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:40 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/questions.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Rajya Sabha · Session 271 · 13/08/2026 · Starred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/271/English_2026813_SQ%2013082026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|271|2026-08-13|STARRED</guid>
-      <pubDate>Thu, 13 Aug 2026 12:00:00 GMT</pubDate>
+      <title>Rajya Sabha · Session 272 · 22/12/2026 · Starred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261222_SQCRC22.12.2026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-22|STARRED</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <description>STARRED · Rajya Sabha</description>
       <category>STARRED</category>
       <category>Rajya Sabha</category>
     </item>
     <item>
-      <title>Rajya Sabha · Session 271 · 13/08/2026 · Unstarred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/271/English_2026813_UQ%2013082026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|271|2026-08-13|UNSTARRED</guid>
-      <pubDate>Thu, 13 Aug 2026 12:00:00 GMT</pubDate>
+      <title>Rajya Sabha · Session 272 · 22/12/2026 · Unstarred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261222_UQCRC22.12.2026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-22|UNSTARRED</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED · Rajya Sabha</description>
+      <category>UNSTARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
+    <item>
+      <title>Rajya Sabha · Session 272 · 21/12/2026 · Starred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_SQ%20List%2021%20December%202026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-21|STARRED</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED · Rajya Sabha</description>
+      <category>STARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
+    <item>
+      <title>Rajya Sabha · Session 272 · 21/12/2026 · Unstarred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261221_UQ%20List%2021%20December%202026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-21|UNSTARRED</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description>UNSTARRED · Rajya Sabha</description>
       <category>UNSTARRED</category>
       <category>Rajya Sabha</category>
@@ -483,26 +501,6 @@
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>UNSTARRED Q3936 · Min. of RAILWAYS · Shri Baijayant Panda · Lok Sabha</description>
       <category>RAILWAYS</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Electronics Hardware Technology Park Scheme</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3937_gGMf6Y.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3937</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3937 · Min. of ELECTRONICS AND INFORMATION TECHNOLOGY · Shri Bastipati Nagaraju · Lok Sabha</description>
-      <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Rate of Inflation</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3938_LnoNC1.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3938</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3938 · Min. of CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION · Shri Sanjay Haribhau Jadhav · Lok Sabha</description>
-      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>

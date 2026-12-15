@@ -5,9 +5,65 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:56:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:40 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year 2021-22</title>
+      <link>https://cag.gov.in/en/audit-report/details/125869</link>
+      <guid isPermaLink="false">cag:125869</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year ended March 2018</title>
+      <link>https://cag.gov.in/en/audit-report/details/125870</link>
+      <guid isPermaLink="false">cag:125870</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year ended March 2019</title>
+      <link>https://cag.gov.in/en/audit-report/details/125871</link>
+      <guid isPermaLink="false">cag:125871</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year 2022-23</title>
+      <link>https://cag.gov.in/en/audit-report/details/125872</link>
+      <guid isPermaLink="false">cag:125872</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year ended March 2020</title>
+      <link>https://cag.gov.in/en/audit-report/details/125873</link>
+      <guid isPermaLink="false">cag:125873</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year ended March 2019</title>
+      <link>https://cag.gov.in/en/audit-report/details/125875</link>
+      <guid isPermaLink="false">cag:125875</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
+    <item>
+      <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year ended March 2020</title>
+      <link>https://cag.gov.in/en/audit-report/details/125877</link>
+      <guid isPermaLink="false">cag:125877</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local Bodies audit · 2026</description>
+      <category>Local Bodies</category>
+    </item>
     <item>
       <title>Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities to 110 villages by Bengaluru Water Supply and Sewerage Board - Government of Karnataka Report No. 5 of 2026 (Performance Audit – Civil)</title>
       <link>https://cag.gov.in/en/audit-report/details/125868</link>
@@ -346,62 +402,6 @@
       <link>https://cag.gov.in/en/audit-report/details/126283</link>
       <guid isPermaLink="false">cag:126283</guid>
       <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Union Territory Finances for the year 2024-25 -Report No.1 of 2026</title>
-      <link>https://cag.gov.in/en/audit-report/details/126307</link>
-      <guid isPermaLink="false">cag:126307</guid>
-      <pubDate>Mon, 31 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Compliance Audit Report for the year ended March 2024 - Union Territory Puducherry-Report No.2 of 2026</title>
-      <link>https://cag.gov.in/en/audit-report/details/126308</link>
-      <guid isPermaLink="false">cag:126308</guid>
-      <pubDate>Mon, 31 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on State Finances for the year 2024-25 – Government of Meghalaya</title>
-      <link>https://cag.gov.in/en/audit-report/details/126183</link>
-      <guid isPermaLink="false">cag:126183</guid>
-      <pubDate>Fri, 28 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on State Revenues for the year ended 31 March 2024 – Government of Meghalaya</title>
-      <link>https://cag.gov.in/en/audit-report/details/126191</link>
-      <guid isPermaLink="false">cag:126191</guid>
-      <pubDate>Fri, 28 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Social, Economic and Revenue Sectors for the year ended 31 March 2024, Government of Mizoram (Report No. 2 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126167</link>
-      <guid isPermaLink="false">cag:126167</guid>
-      <pubDate>Thu, 27 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on State Finances for the year 2024-25, Government of Mizoram (Report No. 1 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126157</link>
-      <guid isPermaLink="false">cag:126157</guid>
-      <pubDate>Tue, 25 Aug 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on State Finances for the year 2024-2025 (Government of Rajasthan) (Report No. 05 of the year 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126063</link>
-      <guid isPermaLink="false">cag:126063</guid>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
     </item>
