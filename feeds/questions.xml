@@ -5,9 +5,27 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Starred and unstarred questions. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:42:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:48:13 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/questions.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rajya Sabha · Session 272 · 23/12/2026 · Starred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_SQ%20LIST%20231226.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-23|STARRED</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED · Rajya Sabha</description>
+      <category>STARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
+    <item>
+      <title>Rajya Sabha · Session 272 · 23/12/2026 · Unstarred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_UQ%20list%20for%20231226.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-23|UNSTARRED</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED · Rajya Sabha</description>
+      <category>UNSTARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
     <item>
       <title>Rajya Sabha · Session 272 · 22/12/2026 · Starred</title>
       <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261222_SQCRC22.12.2026.pdf?source=rscms</link>
@@ -480,26 +498,6 @@
       <guid isPermaLink="false">questions:ls|18|8|3934</guid>
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>UNSTARRED Q3934 · Min. of RAILWAYS · Shri Ajay Kumar Mandal · Lok Sabha</description>
-      <category>RAILWAYS</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Foodgrain Stock Position and Procurement</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3935_03Luxd.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3935</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3935 · Min. of CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION · Dr. Bhartruhari Mahtab, Shri Dhairyasheel Sambhajirao Mane, Shri Ravindra Shukla Alias Ravi Kishan, Shri Alok Sharma, Dr. Rajesh Mishra, Shri Chavan Ravindra Vasantrao, Shri Balabhadra Majhi, Smt. Kamaljeet Sehrawat, Smt. Himadri Singh, Shri Vijay Baghel · Lok Sabha</description>
-      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Role of Railways in Economic Growth</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3936_IlgCKt.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3936</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3936 · Min. of RAILWAYS · Shri Baijayant Panda · Lok Sabha</description>
       <category>RAILWAYS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
