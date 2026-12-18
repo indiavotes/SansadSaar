@@ -5,9 +5,27 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Starred and unstarred questions. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:48:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:42:43 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/questions.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rajya Sabha · Session 272 · 24/12/2026 · Starred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_SQ%2024122026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-24|STARRED</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED · Rajya Sabha</description>
+      <category>STARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
+    <item>
+      <title>Rajya Sabha · Session 272 · 24/12/2026 · Unstarred</title>
+      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_UQ%2024.12.2026.pdf?source=rscms</link>
+      <guid isPermaLink="false">questions:rs|272|2026-12-24|UNSTARRED</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED · Rajya Sabha</description>
+      <category>UNSTARRED</category>
+      <category>Rajya Sabha</category>
+    </item>
     <item>
       <title>Rajya Sabha · Session 272 · 23/12/2026 · Starred</title>
       <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_SQ%20LIST%20231226.pdf?source=rscms</link>
@@ -478,26 +496,6 @@
       <guid isPermaLink="false">questions:ls|18|8|3932</guid>
       <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
       <description>UNSTARRED Q3932 · Min. of RAILWAYS · Shri C N Annadurai · Lok Sabha</description>
-      <category>RAILWAYS</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Maulana Azad Education Foundation</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3933_Qvve6v.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3933</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3933 · Min. of MINORITY AFFAIRS · Dr. M P Abdussamad Samadani · Lok Sabha</description>
-      <category>MINORITY AFFAIRS</category>
-      <category>UNSTARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Pirpainti–Jasidih New Rail Line Project</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3934_EhE23m.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|8|3934</guid>
-      <pubDate>Wed, 12 Aug 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q3934 · Min. of RAILWAYS · Shri Ajay Kumar Mandal · Lok Sabha</description>
       <category>RAILWAYS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
