@@ -5,9 +5,49 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:42:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:29:37 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Government of Maharashtra Report No. 5 of 2026</title>
+      <link>https://cag.gov.in/en/audit-report/details/125886</link>
+      <guid isPermaLink="false">cag:125886</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>Government of Maharashtra Report No. 6 of 2026</title>
+      <link>https://cag.gov.in/en/audit-report/details/125887</link>
+      <guid isPermaLink="false">cag:125887</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>Report No. 1 of the year 2026 (Performance &amp; Compliance Audit-Civil)</title>
+      <link>https://cag.gov.in/en/audit-report/details/123981</link>
+      <guid isPermaLink="false">cag:123981</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>Performance Audit (Civil) Report No. 3 of 2026: Implementation of the Mahatma Gandhi National Rural Employment Guarantee Act</title>
+      <link>https://cag.gov.in/en/audit-report/details/125382</link>
+      <guid isPermaLink="false">cag:125382</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission</title>
+      <link>https://cag.gov.in/en/audit-report/details/125384</link>
+      <guid isPermaLink="false">cag:125384</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
     <item>
       <title>Report of the Examiner of Local Accounts on Panchayati Raj Institutions for the year 2021-22</title>
       <link>https://cag.gov.in/en/audit-report/details/125869</link>
@@ -361,46 +401,6 @@
       <title>State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 (Report No. 1 of 2026)</title>
       <link>https://cag.gov.in/en/audit-report/details/126203</link>
       <guid isPermaLink="false">cag:126203</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Composite Audit Report--Civil for the year ended March 2024 (Government of Haryana Report No. 4 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126219</link>
-      <guid isPermaLink="false">cag:126219</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on Local Bodies for the period ended March 2024 (Government of Haryana Report No.6 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126237</link>
-      <guid isPermaLink="false">cag:126237</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India Compliance Audit on GST (Government of Haryana Report No. 2 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126255</link>
-      <guid isPermaLink="false">cag:126255</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India Information System Audits (Government of Haryana Report No. 3 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126269</link>
-      <guid isPermaLink="false">cag:126269</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India for the period ended March 2024 Government of Haryana Report No. 5 of 2026 (Compliance Audit- Revenue)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126283</link>
-      <guid isPermaLink="false">cag:126283</guid>
       <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
