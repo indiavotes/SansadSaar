@@ -5,7 +5,7 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Comptroller and Auditor General audit reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:35:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:29:05 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/cag.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -44,6 +44,22 @@
       <title>Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission</title>
       <link>https://cag.gov.in/en/audit-report/details/125384</link>
       <guid isPermaLink="false">cag:125384</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 (Report No. 02 of the Year 2026)</title>
+      <link>https://cag.gov.in/en/audit-report/details/125888</link>
+      <guid isPermaLink="false">cag:125888</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>State audit · 2026</description>
+      <category>State</category>
+    </item>
+    <item>
+      <title>Compliance Audit Report of the Comptroller and Auditor General of India on Revenue and civil for the period ended 31 March 2024 (Report No. 5 of the Year 2026)</title>
+      <link>https://cag.gov.in/en/audit-report/details/125890</link>
+      <guid isPermaLink="false">cag:125890</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
@@ -386,22 +402,6 @@
       <link>https://cag.gov.in/en/audit-report/details/126458</link>
       <guid isPermaLink="false">cag:126458</guid>
       <pubDate>Wed, 02 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>Report of the Comptroller and Auditor General of India on State Finances for the year 2024-25, Government of Manipur</title>
-      <link>https://cag.gov.in/en/audit-report/details/126469</link>
-      <guid isPermaLink="false">cag:126469</guid>
-      <pubDate>Wed, 02 Sep 2026 12:00:00 GMT</pubDate>
-      <description>State audit · 2026</description>
-      <category>State</category>
-    </item>
-    <item>
-      <title>State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 (Report No. 1 of 2026)</title>
-      <link>https://cag.gov.in/en/audit-report/details/126203</link>
-      <guid isPermaLink="false">cag:126203</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
       <description>State audit · 2026</description>
       <category>State</category>
     </item>

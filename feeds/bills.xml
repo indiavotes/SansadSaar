@@ -5,9 +5,54 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Bills introduced in Parliament. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:35:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:29:05 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/bills.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The National Anti-Doping (Amendment) Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/eee1221202631703PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:CI:2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · YOUTH AFFAIRS AND SPORTS</description>
+      <category>Government</category>
+      <category>YOUTH AFFAIRS AND SPORTS</category>
+    </item>
+    <item>
+      <title>The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1221202630408PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:C:2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · Housing and Urban Affairs</description>
+      <category>Government</category>
+      <category>Housing and Urban Affairs</category>
+    </item>
+    <item>
+      <title>THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202623108PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:165:2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · FINANCE</description>
+      <category>Government</category>
+      <category>FINANCE</category>
+    </item>
+    <item>
+      <title>THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622845PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:164:2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · FINANCE</description>
+      <category>Government</category>
+      <category>FINANCE</category>
+    </item>
+    <item>
+      <title>THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622613PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:163:2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · FINANCE</description>
+      <category>Government</category>
+      <category>FINANCE</category>
+    </item>
     <item>
       <title>THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026</title>
       <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20UNION11302026124532PM.pdf?source=legislation</link>
@@ -412,51 +457,6 @@
       <description>Private Member · introduced in Rajya Sabha · AGRICULTURE &amp; FARMERS WELFARE</description>
       <category>Private Member</category>
       <category>AGRICULTURE &amp; FARMERS WELFARE</category>
-    </item>
-    <item>
-      <title>THE INDUSTRIAL RELATIONS CODE (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO2112026123608PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:33:2026</guid>
-      <pubDate>Wed, 11 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LABOUR  AND  EMPLOYMENT</description>
-      <category>Government</category>
-      <category>LABOUR  AND  EMPLOYMENT</category>
-    </item>
-    <item>
-      <title>The Constitution (Amendment) Bill, 2026 (amendment of articles 15, 16, 124, 217, 224 and Seventh Schedule and substitution of article 130)</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/26212202645733PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XV:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · LAW AND JUSTICE</description>
-      <category>Private Member</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>The Commission for Air Quality Management in National Capital Region and Adjoining Areas (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/21212202645550PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XIV:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
-      <category>Private Member</category>
-      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
-    </item>
-    <item>
-      <title>The Artificial Intelligence (Human Health and Medical Education) Regulation Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/25212202645709PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XIII:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HEALTH AND FAMILY WELFARE</description>
-      <category>Private Member</category>
-      <category>HEALTH AND FAMILY WELFARE</category>
-    </item>
-    <item>
-      <title>The Delivery Platforms (Verification of Antecedents of Delivery Personnel) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/24226202624841PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XII:2026</guid>
-      <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HOME AFFAIRS</description>
-      <category>Private Member</category>
-      <category>HOME AFFAIRS</category>
     </item>
   </channel>
 </rss>
