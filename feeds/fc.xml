@@ -5,9 +5,25 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Estimates, Public Accounts and Public Undertakings committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:29:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:01:24 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/fc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Working of Automatic Ticket Vending Machines (ATVMs) in Indian Railways</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_57.pdf?source=app</link>
+      <guid isPermaLink="false">fc:pac|18|57</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Accounts · Report No. 57 · 18th Lok Sabha</description>
+      <category>Public Accounts</category>
+    </item>
+    <item>
+      <title>Construction of lndo-China Border Roads by Border Roads Organisation</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_56.pdf?source=app</link>
+      <guid isPermaLink="false">fc:pac|18|56</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Accounts · Report No. 56 · 18th Lok Sabha</description>
+      <category>Public Accounts</category>
+    </item>
     <item>
       <title>Action Taken by the Government on the Observations/Recommendations of the Committee contained in their 119th Report (17th LS) on &quot;Loss of Revenue due to Failure to revise Casual Occupation and Service Charges&quot;</title>
       <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_55.pdf?source=app</link>
@@ -415,26 +431,6 @@ Lok Sabha) on Bharat Heavy Electricals Limited (BHEL)</title>
       <guid isPermaLink="false">fc:copu|18|16</guid>
       <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
       <description>Public Undertakings · Report No. 16 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>Action taken by the Government on the Observations/Recommendations contained in the Sixth Report of the Committee on Public Undertakings (18th Lok Sabha) on Bharat Sanchar Nigam Limited</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_15.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|15</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 15 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>BHARAT SANCHAR NIGAM LIMITED (BSNL) 
-SETTING UP OF 25,000 WI-FI HOTSPOTS IN BSNL RURAL 
-TELEPHONE EXCHANGES  
-[BASED ON C&amp;AG PARA NO. 4.2 OF REPORT                                   
-NO. 16 OF 2023]</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_14.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|14</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 14 · 18th Lok Sabha</description>
       <category>Public Undertakings</category>
     </item>
   </channel>

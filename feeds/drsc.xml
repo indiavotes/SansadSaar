@@ -5,9 +5,33 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Department-Related Standing Committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:29:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:01:24 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/drsc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations contained in the Twenty-third Report (Eighteenth Lok Sabha) of the Standing Committee on Coal, Mines and Steel on the subject ‘National Mineral Exploration and Development Trust (NMEDT) – Performance and Review’ of the Ministry of Mines</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_33.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:coal|18|33</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Coal, Mines and Steel · Report No. 33 · 18th Lok Sabha</description>
+      <category>Coal, Mines and Steel</category>
+    </item>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations contained in the Sixteenth Report (Eighteenth Lok Sabha) of the Standing Committee on Coal, Mines and Steel on the subject ‘Self-Reliance in Minerals and Metals’ of the Ministry of Mines</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_32.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:coal|18|32</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Coal, Mines and Steel · Report No. 32 · 18th Lok Sabha</description>
+      <category>Coal, Mines and Steel</category>
+    </item>
+    <item>
+      <title>Thirty first Report on ‘Environmental Issues related to Steel Plants’ pertaining to the Ministry of Steel</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_31.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:coal|18|31</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Coal, Mines and Steel · Report No. 31 · 18th Lok Sabha</description>
+      <category>Coal, Mines and Steel</category>
+    </item>
     <item>
       <title>Action Taken by the Government on the Observations/ Recommendations contained in the Twelfth Report of the Committee on ‘Demands for Grants of the Ministry of External Affairs for the year 2026-27’</title>
       <link>https://sansad.in/getFile/app/lsscommittee/External%20Affairs/18_External_Affairs_18.pdf?source=app</link>
@@ -383,30 +407,6 @@
       <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
       <description>Defence · Report No. 24 · 18th Lok Sabha</description>
       <category>Defence</category>
-    </item>
-    <item>
-      <title>Thirty-Fourth Report on Action Taken by the Government on the Observations/Recommendations contained in the Twenty-third Report of the Standing Committee on Chemicals and Fertilizers (Eighteenth Lok Sabha) on ‘Demands for Grants 2026-27’ pertaining to the Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals. </title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Chemicals%20&amp;%20Fertilizers/18_Chemicals_And_Fertilizers_34.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:chemicals|18|34</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Chemicals &amp; Fertilizers · Report No. 34 · 18th Lok Sabha</description>
-      <category>Chemicals &amp; Fertilizers</category>
-    </item>
-    <item>
-      <title>Thirty-Third Report on the subject  ‘Review of Role, functions and duties of National Pharmaceutical Pricing Authority (NPPA) with specific reference to increase in prices of medicines in the Country’ pertaining to the Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Chemicals%20&amp;%20Fertilizers/18_Chemicals_And_Fertilizers_33.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:chemicals|18|33</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Chemicals &amp; Fertilizers · Report No. 33 · 18th Lok Sabha</description>
-      <category>Chemicals &amp; Fertilizers</category>
-    </item>
-    <item>
-      <title>Thirty-Second Report on Action Taken by the Government on the Observations/Recommendations contained in the Twenty-second Report of the Standing Committee on Chemicals and Fertilizers (Eighteenth Lok Sabha) on ‘Demands for Grants 2026-27’ pertaining to the Ministry of Chemicals and Fertilizers, Department of Chemicals and Petrochemicals.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Chemicals%20&amp;%20Fertilizers/18_Chemicals_And_Fertilizers_32.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:chemicals|18|32</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Chemicals &amp; Fertilizers · Report No. 32 · 18th Lok Sabha</description>
-      <category>Chemicals &amp; Fertilizers</category>
     </item>
   </channel>
 </rss>
