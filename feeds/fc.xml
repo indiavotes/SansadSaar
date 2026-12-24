@@ -5,9 +5,25 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Estimates, Public Accounts and Public Undertakings committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:01:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:15:49 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/fc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations of the Public Accounts Committee contained in their One Hundred and Eighth Report (Seventeenth Lok Sabha) on “Dredging Activities in Kolkata Port Trust”</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_59.pdf?source=app</link>
+      <guid isPermaLink="false">fc:pac|18|59</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Accounts · Report No. 59 · 18th Lok Sabha</description>
+      <category>Public Accounts</category>
+    </item>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations of the Public Accounts Committee contained in their Thirty-Third Report (Eighteenth Lok Sabha) on the subject “Levy and regulation of fees, tariffs, user charges etc. on Public Infrastructure and other Public Utilities” - MoRTH and NHAI</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_58.pdf?source=app</link>
+      <guid isPermaLink="false">fc:pac|18|58</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Accounts · Report No. 58 · 18th Lok Sabha</description>
+      <category>Public Accounts</category>
+    </item>
     <item>
       <title>Working of Automatic Ticket Vending Machines (ATVMs) in Indian Railways</title>
       <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_57.pdf?source=app</link>
@@ -414,24 +430,6 @@ NATURAL GAS SECTOR CPSUs</title>
       <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
       <description>Public Accounts · Report No. 33 · 18th Lok Sabha</description>
       <category>Public Accounts</category>
-    </item>
-    <item>
-      <title>Action Taken by the Government on the Observations/Recommendations contained in the Fifth Report of the Committee on Public Undertakings on Indian Railway Finance Corporation Limited (IRFC)</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_17.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|17</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 17 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>Action Taken by the Government on the Observations/Recommendations 
-contained in the Second Report of the Committee on Public Undertakings (18th 
-Lok Sabha) on Bharat Heavy Electricals Limited (BHEL)</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_16.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|16</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 16 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
     </item>
   </channel>
 </rss>
