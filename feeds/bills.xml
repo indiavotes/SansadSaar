@@ -5,458 +5,458 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Bills introduced in Parliament. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:26:52 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/bills.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>THE APPROPRIATION (NO. 4) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO1222202692418PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:170:2026</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>The National Anti-Doping (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/eee1221202631703PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:CI:2026</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Rajya Sabha · YOUTH AFFAIRS AND SPORTS</description>
-      <category>Government</category>
-      <category>YOUTH AFFAIRS AND SPORTS</category>
-    </item>
-    <item>
-      <title>The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1221202630408PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:C:2026</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Rajya Sabha · Housing and Urban Affairs</description>
-      <category>Government</category>
-      <category>Housing and Urban Affairs</category>
-    </item>
-    <item>
-      <title>THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202623108PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:165:2026</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622845PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:164:2026</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro1221202622613PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:163:2026</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20UNION11302026124532PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:160:2026</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE DELIMITATION (SECOND) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20DELI11302026124247PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:159:2026</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE CONSTITUTION (ONE HUNDRED AND THIRTY-SECOND AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro11302026123910PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:158:2026</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE NATIONAL CO-OPERATIVE DEVELOPMENT CORPORATION (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20the%20national%20ENG810202612012PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:156:2026</guid>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · Co-operation</description>
-      <category>Government</category>
-      <category>Co-operation</category>
-    </item>
-    <item>
-      <title>THE KERALA (ALTERATION OF NAME) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro%20the%20Kerala810202611704PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:155:2026</guid>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE MINES AND MINERALS (DEVELOPMENT AND REGULATION) AMENDMENT BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro%20THE%20MINES%20Eng813202633846PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:154:2026</guid>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · MINES</description>
-      <category>Government</category>
-      <category>MINES</category>
-    </item>
-    <item>
-      <title>THE TRIBUNALS REFORMS BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20Tribunal8102026124202PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:153:2026</guid>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE TAXATION AND OTHER LAWS (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20inro84202621314PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:150:2026</guid>
-      <pubDate>Tue, 04 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE APPROPRIATION (NO. 3) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro84202621958PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:149:2026</guid>
-      <pubDate>Tue, 04 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE BANKERS&apos; BOOKS EVIDENCE BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro832026124359PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:147:2026</guid>
-      <pubDate>Mon, 03 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>THE INDIAN STATISTICAL INSTITUTE BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20NTRO832026123318PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:144:2026</guid>
-      <pubDate>Mon, 03 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · STATISTICS AND PROGRAMME IMPLEMENTATION</description>
-      <category>Government</category>
-      <category>STATISTICS AND PROGRAMME IMPLEMENTATION</category>
-    </item>
-    <item>
-      <title>THE REGISTRATION OF BIRTHS AND DEATHS (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro7292026123713PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:140:2026</guid>
-      <pubDate>Wed, 29 Jul 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>The Micro, Small and Medium Enterprises Development (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/e728202624419PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:LXXII:2026</guid>
-      <pubDate>Tue, 28 Jul 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Rajya Sabha · MICRO, SMALL AND MEDIUM ENTERPRISES</description>
-      <category>Government</category>
-      <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
-    </item>
-    <item>
-      <title>THE PUBLIC EXAMINATIONS (PREVENTION OF UNFAIR MEANS) AMENDMENT BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO7272026121928PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:139:2026</guid>
-      <pubDate>Mon, 27 Jul 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · PERSONNEL,  PUBLIC  GRIEVANCES  AND  PENSIONS</description>
-      <category>Government</category>
-      <category>PERSONNEL,  PUBLIC  GRIEVANCES  AND  PENSIONS</category>
-    </item>
-    <item>
-      <title>The Prevention of Insults to National Honour (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/e724202624345PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:LIX:2026</guid>
-      <pubDate>Fri, 24 Jul 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Rajya Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE SUPREME COURT (NUMBER OF JUDGES) AMENDMENT BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/english7202026122228PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:128:2026</guid>
-      <pubDate>Mon, 20 Jul 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE UNION TERRITORIES LAWS (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro%20union416202612834PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:109:2026</guid>
-      <pubDate>Thu, 16 Apr 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE DELIMITATION BILL, 2026.</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO%20THE%20DELIMITATION416202611944PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:108:2026</guid>
-      <pubDate>Thu, 16 Apr 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE CONSTITUTION (ONE HUNDRED AND THIRTY-FIRST AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO416202612944PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:107:2026</guid>
-      <pubDate>Thu, 16 Apr 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Government</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>THE ANDHRA PRADESH REORGANISATION (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro412026124446PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:105:2026</guid>
-      <pubDate>Wed, 01 Apr 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE JAN VISHWAS (AMENDMENT OF PROVISIONS) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20jan%20vishwas327202622259PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:104:2026</guid>
-      <pubDate>Fri, 27 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · COMMERCE AND INDUSTRY</description>
-      <category>Government</category>
-      <category>COMMERCE AND INDUSTRY</category>
-    </item>
-    <item>
-      <title>The Central Armed Police Forces (General Administration) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/be325202625631PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:XLI:2026</guid>
-      <pubDate>Wed, 25 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Rajya Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE FOREIGN CONTRIBUTION (REGULATION) AMENDMENT BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro3252026125456PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:97:2026</guid>
-      <pubDate>Wed, 25 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · HOME AFFAIRS</description>
-      <category>Government</category>
-      <category>HOME AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE CORPORATE LAWS (AMENDMENT) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro3232026122530PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:85:2026</guid>
-      <pubDate>Mon, 23 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · CORPORATE AFFAIRS</description>
-      <category>Government</category>
-      <category>CORPORATE AFFAIRS</category>
-    </item>
-    <item>
-      <title>THE APPROPRIATION (NO. 2) BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro318202663503PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:82:2026</guid>
-      <pubDate>Wed, 18 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
-    </item>
-    <item>
-      <title>The Indian Diaspora and Migrant Workers (Protection and Welfare) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/23e3192026103440AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXXVII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · EXTERNAL AFFAIRS</description>
+      <title>The Prevention of Crimes (Targeted) Against Minorities Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/96%20of%202026%20As1224202690829PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:96:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HOME AFFAIRS</description>
       <category>Private Member</category>
-      <category>EXTERNAL AFFAIRS</category>
+      <category>HOME AFFAIRS</category>
     </item>
     <item>
-      <title>The Central Nursing University Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/28e3192026103632AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXXIV:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HEALTH AND FAMILY WELFARE</description>
-      <category>Private Member</category>
-      <category>HEALTH AND FAMILY WELFARE</category>
-    </item>
-    <item>
-      <title>The Free Education (Secondary to Undergraduate Level) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/31e3192026103730AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXXIII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · EDUCATION</description>
-      <category>Private Member</category>
-      <category>EDUCATION</category>
-    </item>
-    <item>
-      <title>The Digital Networking Platforms (Accountability and User Protection) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/11e3192026103202AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXXII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
+      <title>The Protection of Personality Likeness from Artificial Intelligence Misuse Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/94%20of%202026%20AS1224202693259PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:94:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
       <category>Private Member</category>
       <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
     </item>
     <item>
-      <title>The Anti-Racism and Equality Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/24e3192026103504AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXXI:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
+      <title>The Constitution (Amendment) Bill, 2026 (Amendment of article 16).</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:91:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
       <category>Private Member</category>
       <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
     </item>
     <item>
-      <title>The Asset Tokenisation (Regulation) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/18e3192026103415AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXX:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · FINANCE</description>
+      <title>The Rights of Persons with Disabilities (Amendment) Bill, 2026 (Insertion of new section 38A).</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:90:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
       <category>Private Member</category>
-      <category>FINANCE</category>
+      <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
     </item>
     <item>
-      <title>The Right of Children to Free and Compulsory Education (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/30e3192026103705AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXVII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · EDUCATION</description>
+      <title>The Right of Children to Free and Compulsory Education (Amendment) Bill, 2026 (Amendment of section 2, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/9%20TO%202026%20As1224202684703PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:9:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
       <category>Private Member</category>
       <category>EDUCATION</category>
     </item>
     <item>
-      <title>The Sacred Bond (Parent Care Leave) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/32e3192026103751AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXV:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · LABOUR  AND  EMPLOYMENT</description>
+      <title>The Prevention of Cruelty to Animals (Amendment) Bill, 2026 (Insertion of new section 9A, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/89%20of%202026%20AS1224202695204PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:89:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</description>
       <category>Private Member</category>
-      <category>LABOUR  AND  EMPLOYMENT</category>
+      <category>FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</category>
     </item>
     <item>
-      <title>The National Commission for De-notified, Nomadic and Semi-nomadic Tribes Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/26e3192026103533AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXIX:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
+      <title>The Media (Transparency and Accountability) Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:83:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · INFORMATION AND BROADCASTING</description>
+      <category>Private Member</category>
+      <category>INFORMATION AND BROADCASTING</category>
+    </item>
+    <item>
+      <title>The Bovine (Care and Protection) Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:80:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</description>
+      <category>Private Member</category>
+      <category>FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</category>
+    </item>
+    <item>
+      <title>The Traditional Fishermen (Protection of Rights and Social Welfare) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/78%20of%202026%20AS1224202691554PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:78:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</description>
+      <category>Private Member</category>
+      <category>FISHERIES, ANIMAL HUSBANDRY AND DAIRYING</category>
+    </item>
+    <item>
+      <title>The Banking Regulation (Amendment) Bill, 2026 (Amendment of section 26A, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/77%20of%202026%20AS1224202691511PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:77:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · FINANCE</description>
+      <category>Private Member</category>
+      <category>FINANCE</category>
+    </item>
+    <item>
+      <title>The Ex-Servicemen Priority in Employment (In Defence Supplier Companies and Contractors) Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:76:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · DEFENCE</description>
+      <category>Private Member</category>
+      <category>DEFENCE</category>
+    </item>
+    <item>
+      <title>The National Commission for Welfare of Senior Citizens Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:73:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
       <category>Private Member</category>
       <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
     </item>
     <item>
-      <title>The Silver Economy (Growth and Empowerment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/16e3192026103344AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XXII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
+      <title>The Judicial Accountability Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/70%20of%202026%20H1224202692323PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:70:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Private Member</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
+    <item>
+      <title>The Provision of Healthcare Access and Support to Senior Citizens Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/68%20of%202026%20H1224202692522PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:68:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
       <category>Private Member</category>
       <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
     </item>
     <item>
-      <title>The National Commission for the Entitlements and Welfare of Women Farmers Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/27e3192026103604AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XX:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · AGRICULTURE &amp; FARMERS WELFARE</description>
-      <category>Private Member</category>
-      <category>AGRICULTURE &amp; FARMERS WELFARE</category>
-    </item>
-    <item>
-      <title>The Constitution (Amendment) Bill, 2026 (amendment of article 366)</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/13e3192026103251AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XVIII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · MINORITY AFFAIRS</description>
-      <category>Private Member</category>
-      <category>MINORITY AFFAIRS</category>
-    </item>
-    <item>
-      <title>The Urban Areas (Development and Regulation) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/14e3192026103316AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XVII:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · Housing and Urban Affairs</description>
+      <title>The National Urban Employment Guarantee Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/67%20OF%202026%20AS1224202694513PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:67:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · Housing and Urban Affairs</description>
       <category>Private Member</category>
       <category>Housing and Urban Affairs</category>
     </item>
     <item>
-      <title>The Constitution (Amendment) Bill, 2026 (insertion of new article 21B)</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/12e3192026103224AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:XVI:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · CULTURE</description>
+      <title>The Purvanchal Special Economic Development Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/66%20of%202026%20H1224202692245PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:66:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · FINANCE</description>
       <category>Private Member</category>
-      <category>CULTURE</category>
+      <category>FINANCE</category>
     </item>
     <item>
-      <title>The Kolhapuri Leather Craft (Preservation and Livelihood Security) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/9e3192026103137AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:IX:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · COMMERCE AND INDUSTRY</description>
+      <title>The Environmental Health Regulatory Agency Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/65%20of%202026%20H1224202692600PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:65:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
       <category>Private Member</category>
-      <category>COMMERCE AND INDUSTRY</category>
+      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
     </item>
     <item>
-      <title>The Bharatiya Nyaya Sanhita (Amendment) Bill, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/8e3192026103107AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:I:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · HOME AFFAIRS</description>
+      <title>The Education Loan Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/63%20of%202026%20H1224202692059PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:63:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
+      <category>Private Member</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Online Child Safety Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/60%20of%202026%20AS1224202691242PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:60:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
+      <category>Private Member</category>
+      <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
+    </item>
+    <item>
+      <title>The Gender Respect and Equality Education Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/6%20of%202026%20AS1224202690206PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:6:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
+      <category>Private Member</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Socio-Emotional Support for Elderly Persons Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/59%20of%202026%20H1224202691945PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:59:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
+      <category>Private Member</category>
+      <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
+    </item>
+    <item>
+      <title>The Salary, Allowances and Pension of Members of Parliament (Amendment) Bill, 2026 (Amendment of section 3, etc.)</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/55%20of%202026%20AS1224202694610PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:55:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · PARLIAMENTARY  AFFAIRS</description>
+      <category>Private Member</category>
+      <category>PARLIAMENTARY  AFFAIRS</category>
+    </item>
+    <item>
+      <title>The Environment (Protection) Amendment Bill, 2026 (Amendment of section 2, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/53%20of%202026%20AS1224202692151PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:53:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
+      <category>Private Member</category>
+      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
+    </item>
+    <item>
+      <title>The Education Loan (Accessibility and Affordability) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/50%20OF%202026%20AS1224202693122PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:50:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
+      <category>Private Member</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Coastal Communities (Rehabilitation, Protection and Welfare) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/5%20OF%202026%20AS1224202693925PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:5:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
+      <category>Private Member</category>
+      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
+    </item>
+    <item>
+      <title>The Emigration (Amendment) Bill, 2026 (Amendment of section 2, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/49%20of%202026%20H1224202692723PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:49:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EXTERNAL AFFAIRS</description>
+      <category>Private Member</category>
+      <category>EXTERNAL AFFAIRS</category>
+    </item>
+    <item>
+      <title>The Food Safety and Standards (Amendment) Bill, 2026 (Amendment of section 3, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Hindi/Asintroduced/46%20of%202026%20H1224202692732PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:46:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Consumer Protection (Amendment) Bill, 2026 (Amendment of section 2, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/44%20OF%202026%20AS1224202694641PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:44:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</description>
+      <category>Private Member</category>
+      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
+    </item>
+    <item>
+      <title>The Advocates (Protection from Violence and Professional Immunity) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/41%20of%202026%20AS1224202685403PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:41:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Private Member</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
+    <item>
+      <title>The Prevention of Acid Attacks and Rehabilitation of Acid Attacks Victims Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/4%20of%202026%20AS1224202674935PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:4:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HOME AFFAIRS</description>
       <category>Private Member</category>
       <category>HOME AFFAIRS</category>
     </item>
     <item>
-      <title>THE TRANSGENDER PERSONS (PROTECTION OF RIGHTS) AMENDMENT BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro313202621404PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:79:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
-      <category>Government</category>
+      <title>The All India Institutes of Medical Sciences (Amendment) Bill, 2026 (Insertion of new section 3A)</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/39%20of%202026%20AS1224202694728PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:39:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Minimum Support Price Guarantee Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:36:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · AGRICULTURE &amp; FARMERS WELFARE</description>
+      <category>Private Member</category>
+      <category>AGRICULTURE &amp; FARMERS WELFARE</category>
+    </item>
+    <item>
+      <title>The Prevention of Drug Abuse among Children through School Awareness and Education Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/34%20of%202026%20as1224202681113PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:34:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
+      <category>Private Member</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Sickle Cell Disease and Other Heritable Blood Disorders (Research, Surveillance, Counselling and Treatment) Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:32:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Government Medical Colleges (Graduate and Post Graduate Fees Regulation) in the Union Territory of Dadra and Nagar Haveli and Daman Diu Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/29%20of%202026%20AS1224202690750PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:29:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Public Works (Quality, Safety, Regulation and Accountability) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/27%20of%202026%20AS1224202690547PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:27:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · Housing and Urban Affairs</description>
+      <category>Private Member</category>
+      <category>Housing and Urban Affairs</category>
+    </item>
+    <item>
+      <title>The Maintenance and Welfare of Parents and Senior Citizens Amendment Bill, 2026 (Insertion of new section 21A).</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:25:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · SOCIAL JUSTICE AND EMPOWERMENT</description>
+      <category>Private Member</category>
       <category>SOCIAL JUSTICE AND EMPOWERMENT</category>
     </item>
     <item>
-      <title>THE APPROPRIATION BILL, 2026</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO313202631719PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Government:72:2026</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Government · introduced in Lok Sabha · FINANCE</description>
-      <category>Government</category>
-      <category>FINANCE</category>
+      <title>The Bharatiya Nyaya Sanhita (Amendment) Bill, 2026 (Amendment of section 63, etc.)</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/24%20OF%202026%20AS1224202690929PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:24:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HOME AFFAIRS</description>
+      <category>Private Member</category>
+      <category>HOME AFFAIRS</category>
     </item>
     <item>
-      <title>The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement (Amendment) Bill, 2025</title>
-      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/7e3192026103035AM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:LXXII:2025</guid>
-      <pubDate>Fri, 13 Mar 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Rajya Sabha · RURAL DEVELOPMENT</description>
+      <title>The Protection of Interests of Students belonging to the Scheduled Castes, the Scheduled Tribes and the Other Backward Classes in Higher Educational Institutions Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/23%20OF%202026%20AS1224202681131PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:23:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
       <category>Private Member</category>
-      <category>RURAL DEVELOPMENT</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Compulsory Teaching of Psychology in Educational Institutions Bill, 2026.</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:22:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · EDUCATION</description>
+      <category>Private Member</category>
+      <category>EDUCATION</category>
+    </item>
+    <item>
+      <title>The Prasar Bharati (Broadcasting Corporation of India) Amendment Bill, 2026 (Amendment of section 2 and 12).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/21%20OF%202026%20AS1224202691033PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:21:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · INFORMATION AND BROADCASTING</description>
+      <category>Private Member</category>
+      <category>INFORMATION AND BROADCASTING</category>
+    </item>
+    <item>
+      <title>The Assisted Reproductive Technology (Regulation) Amendment Bill, 2026 (Insertion of new section 14A, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/20%20of%202026%20as1224202684946PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:20:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Constitution (Amendment) Bill, 2026 (Insertion of new article 38A).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/2%20of%202026%20As%20(1)1224202693508PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:2:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
+      <category>Private Member</category>
+      <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
+    </item>
+    <item>
+      <title>The Juvenile Justice (Care and Protection of Children) Amendment Bill, 2026 (Amendment of section 2).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/19%20OF%202026%20AS1224202685316PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:19:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · WOMEN AND CHILD DEVELOPMENT</description>
+      <category>Private Member</category>
+      <category>WOMEN AND CHILD DEVELOPMENT</category>
+    </item>
+    <item>
+      <title>The Mental Healthcare (Amendment) Bill, 2025 (Amendment of section 2, etc.).</title>
+      <link>https://www.indiavotes.com/sansadsaar</link>
+      <guid isPermaLink="false">bills:Private Member:189:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
+      <category>Private Member</category>
+      <category>HEALTH AND FAMILY WELFARE</category>
+    </item>
+    <item>
+      <title>The Code on Social Security (Amendment) Bill, 2026 (Amendment of section 2, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/18%20OF%202026%20AS1224202684749PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:18:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · LABOUR  AND  EMPLOYMENT</description>
+      <category>Private Member</category>
+      <category>LABOUR  AND  EMPLOYMENT</category>
+    </item>
+    <item>
+      <title>The Constitution (Amendment) Bill, 2026 (Amendment of the Seventh Schedule).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/175%20OF%202026%20AS1224202690324PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:175:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
+      <category>Private Member</category>
+      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
+    </item>
+    <item>
+      <title>The Constitution (Amendment) Bill, 2026 (Amendment of articles 84 and 173).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/174%20OF%202026%20AS1224202694840PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:174:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Private Member</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
+    <item>
+      <title>The Constitution (Amendment) Bill, 2026 (Amendment of article 243K, etc.).</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/172%20of%202026%20TO%20BE%20AS1224202690558PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:172:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
+      <category>Private Member</category>
+      <category>LAW AND JUSTICE</category>
+    </item>
+    <item>
+      <title>The Strategic Programme for Advancing National Diversity and Arts Network (SPANDAN) Bill, 2026.</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/17%20OF%202026%20AS1224202694435PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Private Member:17:2026</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Private Member · introduced in Lok Sabha · CULTURE</description>
+      <category>Private Member</category>
+      <category>CULTURE</category>
     </item>
   </channel>
 </rss>

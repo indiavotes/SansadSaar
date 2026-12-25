@@ -5,7 +5,7 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Starred and unstarred questions. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:26:52 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/questions.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -63,440 +63,442 @@
       <category>Rajya Sabha</category>
     </item>
     <item>
-      <title>Rajya Sabha · Session 272 · 24/12/2026 · Starred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_SQ%2024122026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-24|STARRED</guid>
+      <title>Guidelines for Compensation to Farmers for Laying Transmission Lines</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS61_hVHduF.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|61</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED · Rajya Sabha</description>
+      <description>STARRED Q61 · Min. of POWER · Shri Lalji Verma · Lok Sabha</description>
+      <category>POWER</category>
       <category>STARRED</category>
-      <category>Rajya Sabha</category>
+      <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Rajya Sabha · Session 272 · 24/12/2026 · Unstarred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261224_UQ%2024.12.2026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-24|UNSTARRED</guid>
+      <title>Impact of Induction Cooking on Power Demand and Grid Stability</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS62_riWrzA.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|62</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED · Rajya Sabha</description>
-      <category>UNSTARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Growth of Solar Energy Utilisation</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS41_hXPSsX.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|41</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q41 · Min. of NEW AND RENEWABLE ENERGY · Shri T R Baalu · Lok Sabha</description>
-      <category>NEW AND RENEWABLE ENERGY</category>
+      <description>STARRED Q62 · Min. of POWER · Shri Eatala Rajender · Lok Sabha</description>
+      <category>POWER</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Freight Transit Time on Railways</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS42_UHhvXb.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|42</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q42 · Min. of RAILWAYS · Thiru Arun Nehru · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Pradhan Mantri Vishwakarma Yojana</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS63_O5DZSs.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|63</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q63 · Min. of MICRO, SMALL AND MEDIUM ENTERPRISES · Shri Rajesh Naranbhai Chudasama, Shri Rahul Singh Lodhi · Lok Sabha</description>
+      <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>High Speed Growth Corridors</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS43_KL1OTe.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|43</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q43 · Min. of RAILWAYS · Shri Ravindra Dattaram Waikar, Shri Naresh Ganpat Mhaske · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Expansion of Regional Aviation under UDAN  Scheme</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS64_uycfvL.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|64</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q64 · Min. of CIVIL AVIATION · Shri Godam Nagesh, Shri Shankar Lalwani · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Belagavi-Kittur-Dharwad Railway Line</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS44_GzwfQ7.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|44</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q44 · Min. of RAILWAYS · Shri Jagadish Shettar · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Protection of Riverine Communities</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS65_4noxKT.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|65</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q65 · Min. of JAL SHAKTI · Smt. Shambhavi, Shri Arun Bharti · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Coal Blocks Offered under Commercial Coal Mining</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS45_yW6cXn.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|45</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q45 · Min. of COAL · Shri Manish Jaiswal, Shri Dineshbhai Makwana · Lok Sabha</description>
-      <category>COAL</category>
+      <title>Mitigation of Urban Flooding</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS66_wzFNtR.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|66</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q66 · Min. of HOUSING AND URBAN AFFAIRS · Dr. D Ravi Kumar · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Reclassification of Ration Cards in Puducherry</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS46_xAvWbc.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|46</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q46 · Min. of CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION · Shri Ve Vaithilingam · Lok Sabha</description>
-      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
+      <title>NH Projects in Kosi-Seemanchal Region</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS67_1De7N1.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|67</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q67 · Min. of ROAD TRANSPORT AND HIGHWAYS · Shri Rajesh Ranjan · Lok Sabha</description>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Implementation of Kavach Version 4.0 in Railways</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS47_XCZXJZ.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|47</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q47 · Min. of RAILWAYS · Dr. K Sudhakar · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Development of Air Cargo Infrastructure at Visakhapatnam Airport</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS68_8FpHOR.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|68</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q68 · Min. of CIVIL AVIATION · Dr. C M Ramesh · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Urban Weather Monitoring</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS48_RFlRDB.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|48</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q48 · Min. of EARTH SCIENCES · Ms. Bansuri Swaraj, Shri Shrirang Appa Chandu Barne · Lok Sabha</description>
-      <category>EARTH SCIENCES</category>
+      <title>Dynamic Groundwater Resources Assessment</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS69_xY08Ab.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|69</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q69 · Min. of JAL SHAKTI · Shri Magunta Sreenivasulu Reddy, Shri Chavan Ravindra Vasantrao · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Wind Energy Capacity</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS49_mOy3Ry.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|49</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q49 · Min. of NEW AND RENEWABLE ENERGY · Smt. Manju Sharma · Lok Sabha</description>
-      <category>NEW AND RENEWABLE ENERGY</category>
+      <title>Sewage Infrastructure Projects in Bihar</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS70_wZBeif.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|70</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q70 · Min. of JAL SHAKTI · Shri Gopal Jee Thakur · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Installation of Telecom Towers</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS50_knpQyW.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|50</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q50 · Min. of COMMUNICATIONS · Shri Ajay Kumar Mandal · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Road Accidents and Rectification of Blind Spots</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS71_KFrXcg.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|71</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q71 · Min. of ROAD TRANSPORT AND HIGHWAYS · Shri Babu Singh Kushwaha, Shri Devesh Shakya · Lok Sabha</description>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>PM-WANI in Andhra Pradesh</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS51_3eS5Ug.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|51</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q51 · Min. of COMMUNICATIONS · Shri P V Midhun Reddy · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Namami Gange Programme and Treatment of Polluted River Stretches</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS72_q0DEsD.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|72</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q72 · Min. of JAL SHAKTI · Dr. Prashant Yadaorao Padole, Shri Arun Govil · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>PM Gati Shakti National Master Plan</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS52_s537Zm.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|52</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q52 · Min. of RAILWAYS · Dr. Shivaji Bandappa Kalge, Shri Gyaneshwar Patil · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Maintenance of Quality Standards of NHs</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS73_hvLuRp.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|73</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q73 · Min. of ROAD TRANSPORT AND HIGHWAYS · Smt. Poonamben Hematbhai Maadam · Lok Sabha</description>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Mobile Network Outages and Call-drop Incidents</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS53_XcjAtE.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|53</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q53 · Min. of COMMUNICATIONS · Shri Zia Ur Rehman · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Development of Thoothukudi Airport</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS74_6dNZ33.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|74</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q74 · Min. of CIVIL AVIATION · Smt. Kanimozhi Rajathi Karunanidhi · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Progress of Railway Projects in Jaunpur</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS54_xrLqGC.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|54</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q54 · Min. of RAILWAYS · Shri Babu Singh Kushwaha · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Pandiyar-Punnampuzha River Linking Project</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS75_PqBo9S.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|75</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q75 · Min. of JAL SHAKTI · Shri K E Prakash · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Construction of ROBs and RUBs in Delhi</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS55_c9A8Ln.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|55</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q55 · Min. of RAILWAYS · Shri Yogender Chandolia · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Development of Malda Airport</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS76_VEtfo1.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|76</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q76 · Min. of CIVIL AVIATION · Shri Isha Khan Choudhury · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>VISTAR Scheme</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS56_ZRQvW9.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|56</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q56 · Min. of STATISTICS AND PROGRAMME IMPLEMENTATION · Smt. Bijuli Kalita Medhi, Shri Pratap Chandra Sarangi · Lok Sabha</description>
-      <category>STATISTICS AND PROGRAMME IMPLEMENTATION</category>
+      <title>Expansion of Airport Infrastructure</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS77_0Uclpc.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|77</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q77 · Min. of CIVIL AVIATION · Shri Zia Ur Rehman · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Lakshmikantapur-Namkhana Railway Line</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS57_kA5FeR.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|57</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q57 · Min. of RAILWAYS · Shri Bapi Haldar · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Operationalisation of EMRSs in Ladakh</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS78_tW1Ipy.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|78</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q78 · Min. of TRIBAL AFFAIRS · Shri Mohmad Haneefa · Lok Sabha</description>
+      <category>TRIBAL AFFAIRS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Technical Institutes and Startups from Madhya Pradesh, Bihar and Uttar Pradesh</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS58_XWY47x.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|58</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q58 · Min. of COMMUNICATIONS · Shri Arun Bharti, Dr. Lata Wankhede · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>National Highway Projects in Odisha</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS79_5Lsfi4.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|79</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q79 · Min. of ROAD TRANSPORT AND HIGHWAYS · Shri Baijayant Panda · Lok Sabha</description>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Progress of BharatNet Phase-III in Madhya Pradesh</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS59_e3182R.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|59</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q59 · Min. of COMMUNICATIONS · Shri Ganesh Singh · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Regional Air Connectivity for Mumbai</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS80_BMKqyy.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|80</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>STARRED Q80 · Min. of CIVIL AVIATION · Prof. Varsha Eknath Gaikwad · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>STARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Commercial Coal Mines Auction in Odisha</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS60_9usxdo.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|60</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED Q60 · Min. of COAL · Smt. Sangeeta Kumari Singh Deo · Lok Sabha</description>
-      <category>COAL</category>
-      <category>STARRED</category>
-      <category>Lok Sabha</category>
-    </item>
-    <item>
-      <title>Release of RDF Dues</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU461_gk9cRx.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|461</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q461 · Min. of CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION · Shri Sukhjinder Singh Randhawa · Lok Sabha</description>
-      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
+      <title>Impact of Coastal Erosion along the Konkan Region</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU691_zR5RbV.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|691</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q691 · Min. of JAL SHAKTI · Shri Narayan Tatu Rane · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Solar Pumps Installed under PM-KUSUM</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU462_cB4Zu6.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|462</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q462 · Min. of NEW AND RENEWABLE ENERGY · Shri Ummeda Ram Beniwal · Lok Sabha</description>
-      <category>NEW AND RENEWABLE ENERGY</category>
+      <title>Un-electrified  Households under SAUBHAGYA</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU692_MlKyB9.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|692</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q692 · Min. of POWER · Km. Sudha R · Lok Sabha</description>
+      <category>POWER</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>e-SAKSHI Mobile Application</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU463_AoYnWo.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|463</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q463 · Min. of STATISTICS AND PROGRAMME IMPLEMENTATION · Dr. Jayanta Kumar Roy · Lok Sabha</description>
-      <category>STATISTICS AND PROGRAMME IMPLEMENTATION</category>
+      <title>Registration and Closure of MSMEs</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU693_NgmCId.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|693</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q693 · Min. of MICRO, SMALL AND MEDIUM ENTERPRISES · Shri Arvind Ganpat Sawant · Lok Sabha</description>
+      <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Implementation of Kavach on High-density Traffic Rail Sections</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU464_WmCZTU.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|464</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q464 · Min. of RAILWAYS · Shri Chandra Prakash Joshi · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>SME Growth Fund</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU694_vta1zd.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|694</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q694 · Min. of MICRO, SMALL AND MEDIUM ENTERPRISES · Thiru Arun Nehru · Lok Sabha</description>
+      <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Mineral Exploration and Coal Deposits in Maharashtra</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU465_ctB9Gz.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|465</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q465 · Min. of MINES · Shri Anil Yeshwant Desai · Lok Sabha</description>
-      <category>MINES</category>
+      <title>Implementation and Progress of RRR Component of PMKSY</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU695_1GAyKI.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|695</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q695 · Min. of JAL SHAKTI · Ms. S Jothimani · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Ongole–Donakonda Railway Project</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU466_jVAIrM.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|466</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q466 · Min. of RAILWAYS · Shri Magunta Sreenivasulu Reddy · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Review of Urban Development Schemes and Programmes</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU696_Mn7I5R.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|696</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q696 · Min. of HOUSING AND URBAN AFFAIRS · Thiru Thanga Tamilselvan · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>PM-SGMBY in Chandigarh</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU467_8YcCSs.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|467</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q467 · Min. of NEW AND RENEWABLE ENERGY · Shri Manish Tewari · Lok Sabha</description>
-      <category>NEW AND RENEWABLE ENERGY</category>
+      <title>New Food Processing Industries</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU697_jELjMN.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|697</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q697 · Min. of FOOD PROCESSING INDUSTRIES · Smt. Manju Sharma · Lok Sabha</description>
+      <category>FOOD PROCESSING INDUSTRIES</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Operationalisation of RECLAIM Framework</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU468_TpDdDL.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|468</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q468 · Min. of COAL · Shri Brijmohan Agrawal · Lok Sabha</description>
-      <category>COAL</category>
+      <title>Frequent Power Outages and Electricity Supply Disruptions in Chennai</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU698_WPVAnh.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|698</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q698 · Min. of POWER · Dr. Rani Srikumar · Lok Sabha</description>
+      <category>POWER</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Operational Coal Mines in Odisha</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU469_2inRgc.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|469</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q469 · Min. of COAL · Smt. Malvika Devi · Lok Sabha</description>
-      <category>COAL</category>
+      <title>Floods and Erosion caused by Rapti River</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU699_ZdewvI.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|699</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q699 · Min. of JAL SHAKTI · Shri Ram Shiromani Verma · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Export Linked Incentives for Wind Turbines Manufacturers</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU470_iA2Lzm.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|470</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q470 · Min. of NEW AND RENEWABLE ENERGY · Adv K. Francis George · Lok Sabha</description>
-      <category>NEW AND RENEWABLE ENERGY</category>
+      <title>Progress of Affordable Rental Housing Scheme under PMAY-U 2.0</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU700_febSV2.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|700</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q700 · Min. of HOUSING AND URBAN AFFAIRS · Shri Ashok Kumar Rawat, Smt. Bharti Pardhi, Shri Magunta Sreenivasulu Reddy, Shri Dhairyasheel Sambhajirao Mane, Shri Jashubhai Bhilubhai Rathva, Shri Chavda Vinod Lakhamshi, Shri Mukeshkumar Chandrakaant Dalal, Shri Sudheer Gupta, Shri Chavan Ravindra Vasantrao, Dr. Rajesh Mishra, Shri Kota Srinivasa Poojary, Shri Yogender Chandolia, Ms. Bansuri Swaraj, Shri Bhojraj Nag, Shri Shivmangal Singh Tomar, Shri Naba Charan Majhi, Shri Ramesh Awasthi, Shri Alok Sharma, Shri Pradeep Kumar Singh, Shri Joyanta Basumatary, Shri Shrirang Appa Chandu Barne, Shri Jugal Kishore, Shri Kripanath Mallah, Shri Vishweshwar Hegde Kageri, Smt. Mahima Kumari Mewar, Shri Trivendra Singh Rawat, Shri P P Chaudhary, Shri Khagen Murmu, Shri Anup Sanjay Dhotre, Shri Vishnu Dayal Ram, Shri Balabhadra Majhi, Shri Amar Sharadrao Kale, Shri Arun Govil, Shri Hasmukhbhai Somabhai Patel, Smt. Smita Uday Wagh, Dr. Prashant Yadaorao Padole · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Progress of BharatNet Programme in Maharashtra and Andhra Pradesh</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU471_UykTwj.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|471</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q471 · Min. of COMMUNICATIONS · Dr. Shrikant Eknath Shinde, Shri Ravindra Dattaram Waikar, Dr. D. Purandeswari, Shri Vishaldada Prakashbapu Patil, Shri Naresh Ganpat Mhaske · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Bharatiya Vayuyan Niyam, 2026</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU701_c391JC.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|701</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q701 · Min. of CIVIL AVIATION · Shri Yogender Chandolia, Shri Vishnu Dayal Ram, Smt. June Maliah, Shri Pradeep Kumar Singh, Shri Alok Sharma, Shri Amar Sharadrao Kale, Shri Manoj Tiwari, Shri Mukeshkumar Chandrakaant Dalal, Shri Ashok Kumar Rawat, Shri Joyanta Basumatary, Shri Kripanath Mallah, Shri Anil Firojiya, Shri Sanjay Haribhau Jadhav, Shri Khagen Murmu · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Doorstep Postal Banking Services</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU472_6OAeJI.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|472</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q472 · Min. of COMMUNICATIONS · Shri Kunduru Raghuveer · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Implementation of Construction and Demolition Waste Management Rules, 2025</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU702_ZqWnfC.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|702</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q702 · Min. of HOUSING AND URBAN AFFAIRS · Shri Ashok Kumar Rawat, Shri Ashish Dubey, Shri Godam Nagesh, Dr. Hemant Vishnu Savara, Shri Sudheer Gupta, Shri Shankar Lalwani, Shri Praveen Patel, Shri Kripanath Mallah, Shri Vishweshwar Hegde Kageri, Shri Trivendra Singh Rawat, Ms. Bansuri Swaraj, Shri Damodar Agrawal, Shri Parbhubhai Nagarbhai Vasava, Smt. Kamaljeet Sehrawat, Shri Sanjay Haribhau Jadhav · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Misleading Advertisements and Regulation of Digital Marketing</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU473_45CqfH.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|473</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q473 · Min. of CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION · Shri K C Venugopal · Lok Sabha</description>
-      <category>CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION</category>
+      <title>Functioning of Ashram Schools</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU703_vq2QX9.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|703</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q703 · Min. of TRIBAL AFFAIRS · Shri Bhausaheb Rajaram Wakchaure · Lok Sabha</description>
+      <category>TRIBAL AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Subsidised Access to ISRO Infrastructure</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU474_f4Wpto.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|474</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q474 · Min. of SPACE · Shri Rajeev Rai · Lok Sabha</description>
-      <category>SPACE</category>
+      <title>Transmission and Distribution Infrastructure in Odisha</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU704_0p6SgF.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|704</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q704 · Min. of POWER · Smt. Malvika Devi · Lok Sabha</description>
+      <category>POWER</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Salona–Khumtai/Jorhat–Sivasagar/Dangri–Saikhowaghat Railway Lines</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU475_cXjrBk.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|475</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q475 · Min. of RAILWAYS · Shri Gaurav Gogoi · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Smart Electricity Meters installed under RDSS</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU705_kD04Mf.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|705</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q705 · Min. of POWER · Dr. Bhartruhari Mahtab · Lok Sabha</description>
+      <category>POWER</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Food Irradiation Infrastructure for Reducing Post-Harvest Losses</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU476_HLOSXq.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|476</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q476 · Min. of ATOMIC ENERGY · Ms Kangna Ranaut · Lok Sabha</description>
-      <category>ATOMIC ENERGY</category>
+      <title>PNG Leakage Incident and Safety Measures</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU706_oN2jer.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|706</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q706 · Min. of PETROLEUM AND NATURAL GAS · Shri Benny Behanan · Lok Sabha</description>
+      <category>PETROLEUM AND NATURAL GAS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Telephone Exchanges and Performance of BSNL and MTNL</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU477_IWscWd.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|477</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q477 · Min. of COMMUNICATIONS · Dr. Ganapathy Rajkumar P · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Price of Commercial LPG Cylinder</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU707_d8wqFH.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|707</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q707 · Min. of PETROLEUM AND NATURAL GAS · Shri Rajmohan Unnithan · Lok Sabha</description>
+      <category>PETROLEUM AND NATURAL GAS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Growth of Media and Entertainment Sector</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU478_fxQvT9.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|478</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q478 · Min. of INFORMATION AND BROADCASTING · Shri Bunty Vivek Sahu, Shri Nalin Soren, Smt. Bijuli Kalita Medhi, Shri Ashish Dubey, Shri Jashubhai Bhilubhai Rathva, Shri Chavda Vinod Lakhamshi, Shri Mukeshkumar Chandrakaant Dalal, Shri Bibhu Prasad Tarai, Shri Sudheer Gupta, Shri Ramesh Awasthi, Shri Saumitra Khan, Shri Chandan Chauhan, Shri Vijay Baghel, Shri Jugal Kishore, Shri Damodar Agrawal, Ms. Bansuri Swaraj, Shri Trivendra Singh Rawat, Shri Suresh Kumar Kashyap, Shri Miteshbhai Rameshbhai Patel, Shri Mahesh Kashyap, Shri Manoj Tiwari, Shri Chandra Prakash Joshi · Lok Sabha</description>
-      <category>INFORMATION AND BROADCASTING</category>
+      <title>Expansion of Navi Mumbai Airport</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU708_n9zSJq.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|708</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q708 · Min. of CIVIL AVIATION · Dr. Shrikant Eknath Shinde, Shri Ravindra Dattaram Waikar, Shri Naresh Ganpat Mhaske · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Vande Bharat Sleeper Trains to Sikh Shrines</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU479_L2Q1ZQ.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|479</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q479 · Min. of RAILWAYS · Shri Gurmeet Singh Meet Hayer · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Cleanliness in Smart Cities</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU709_FfLI60.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|709</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q709 · Min. of HOUSING AND URBAN AFFAIRS · Shri K C Venugopal · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Hydrogen Train on the Jind-Sonipat Railway Section</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU480_MBDV3g.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|480</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q480 · Min. of RAILWAYS · Shri Satpal Brahamchari · Lok Sabha</description>
-      <category>RAILWAYS</category>
+      <title>Incentive Scheme for Promotion of Domestic PNG Connections</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU710_gy2Te4.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|710</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q710 · Min. of PETROLEUM AND NATURAL GAS · Shri Khagen Murmu, Shri Captain Brijesh Chowta, Smt. Kamaljeet Sehrawat, Shri Manoj Tiwari, Shri Jashubhai Bhilubhai Rathva, Shri Chavda Vinod Lakhamshi, Shri Mukeshkumar Chandrakaant Dalal, Shri Bibhu Prasad Tarai, Shri Shankar Lalwani, Shri Anil Firojiya, Shri Praveen Patel, Shri Vijay Baghel, Shri Yogender Chandolia, Shri Hanuman Beniwal, Shri G M Harish Balayogi, Shri Vijay Kumar Dubey, Shri Dulu Mahato, Dr. Prashant Yadaorao Padole, Dr. K Sudhakar, Dr. Hemant Vishnu Savara, Shri Dileshwar Kamait, Shri Ramesh Awasthi, Shri Manish Jaiswal, Shri Avimanyu Sethi, Shri Alok Sharma, Shri Kali Charan Singh, Smt. Mahima Kumari Mewar, Dr. Manna Lal Rawat, Shri Janardan Mishra · Lok Sabha</description>
+      <category>PETROLEUM AND NATURAL GAS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Digital Addresses (DIGIPINs) Generated</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU481_nj5Lpi.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|481</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q481 · Min. of COMMUNICATIONS · Shri Anup Sanjay Dhotre, Smt. Smita Uday Wagh, Shri Balabhadra Majhi, Shri Chandra Prakash Joshi, Shri Shrirang Appa Chandu Barne, Shri Vishweshwar Hegde Kageri, Dr. Manna Lal Rawat, Shri Rahul Singh Lodhi, Shri Jaswantsinh Sumanbhai Bhabhor, Smt. Bharti Pardhi, Shri Rajiv Pratap Rudy, Dr. Prashant Yadaorao Padole, Shri Bunty Vivek Sahu, Shri Nalin Soren, Shri Shivmangal Singh Tomar, Shri Bhojraj Nag, Shri Jashubhai Bhilubhai Rathva, Shri Chavda Vinod Lakhamshi, Shri Dileshwar Kamait, Shri Naba Charan Majhi, Shri Avimanyu Sethi · Lok Sabha</description>
-      <category>COMMUNICATIONS</category>
+      <title>Establishment of EMRSs in West Bengal</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU711_2WVytB.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|711</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q711 · Min. of TRIBAL AFFAIRS · Shri Bapi Haldar · Lok Sabha</description>
+      <category>TRIBAL AFFAIRS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
     <item>
-      <title>Periodic Labour Force Survey</title>
-      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU482_Zhxq6G.pdf?source=lsapps</link>
-      <guid isPermaLink="false">questions:ls|18|9|482</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED Q482 · Min. of STATISTICS AND PROGRAMME IMPLEMENTATION · Shri Ashok Kumar Rawat, Shri P C Mohan, Shri Yogender Chandolia, Shri Damodar Agrawal, Shri Trivendra Singh Rawat, Shri Bibhu Prasad Tarai, Shri Ramesh Awasthi, Shri Pradeep Kumar Singh, Shri Balabhadra Majhi, Smt. Kamaljeet Sehrawat · Lok Sabha</description>
-      <category>STATISTICS AND PROGRAMME IMPLEMENTATION</category>
+      <title>Management of Groundwater Resources</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU712_g7UzdA.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|712</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q712 · Min. of JAL SHAKTI · Shri Chamala Kiran Kumar Reddy · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>PM e-Bus Sewa Scheme in Uttar Pradesh</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU713_jvIkNp.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|713</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q713 · Min. of HOUSING AND URBAN AFFAIRS · Shri Sanatan Pandey · Lok Sabha</description>
+      <category>HOUSING AND URBAN AFFAIRS</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Empowering MSMEs through Specific Initiatives</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU714_fwhzzC.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|714</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q714 · Min. of MICRO, SMALL AND MEDIUM ENTERPRISES · Shri Kamakhya Prasad Tasa · Lok Sabha</description>
+      <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>

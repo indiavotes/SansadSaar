@@ -5,7 +5,7 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Department-Related Standing Committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:26:52 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/drsc.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -56,6 +56,31 @@
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <description>Coal, Mines and Steel · Report No. 31 · 18th Lok Sabha</description>
       <category>Coal, Mines and Steel</category>
+    </item>
+    <item>
+      <title>‘Challenges/Opportunities in the Wool Sector&apos; pertaining to the Ministry of Textiles.</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Labour,%20Textiles%20and%20Skill%20Development/18_Labour_Textiles_and_Skill_Development_23.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:labour|18|23</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Labour, Textiles and Skill Development · Report No. 23 · 18th Lok Sabha</description>
+      <category>Labour, Textiles and Skill Development</category>
+    </item>
+    <item>
+      <title>Action taken by the Government on the Observations/Recommendations of the Committee contained in their 
+Seventeenth Report (Eighteenth Lok Sabha) on ‘Demands for Grants (2026-27)’ of the Ministry of Skill Development and Entrepreneurship. </title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Labour,%20Textiles%20and%20Skill%20Development/18_Labour_Textiles_and_Skill_Development_22.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:labour|18|22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Labour, Textiles and Skill Development · Report No. 22 · 18th Lok Sabha</description>
+      <category>Labour, Textiles and Skill Development</category>
+    </item>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations of the Committee contained in their Fifteenth Report (Eighteenth Lok Sabha) on ‘Demands for Grants (2026-27)’ of the Ministry of Labour and Employment.</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Labour,%20Textiles%20and%20Skill%20Development/18_Labour_Textiles_and_Skill_Development_21.pdf?source=app</link>
+      <guid isPermaLink="false">drsc:labour|18|21</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Labour, Textiles and Skill Development · Report No. 21 · 18th Lok Sabha</description>
+      <category>Labour, Textiles and Skill Development</category>
     </item>
     <item>
       <title>Action Taken by the Government on the Observations/ Recommendations contained in the Twelfth Report of the Committee on ‘Demands for Grants of the Ministry of External Affairs for the year 2026-27’</title>
@@ -384,30 +409,6 @@
       <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
       <description>Railways · Report No. 9 · 18th Lok Sabha</description>
       <category>Railways</category>
-    </item>
-    <item>
-      <title>Eleventh Action Taken Report on Action Taken by the Government on the recommendations contained in the Seventh Report (Eighteenth Lok Sabha) of the Standing Committee on Housing and Urban Affairs (2025-26) on the subject, ‘Review of Atal Mission for Rejuvenation and Urban Transformation (AMRUT) with special emphasis on Urban Drinking Water’.</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Housing%20and%20Urban%20Affairs/18_Housing_and_Urban_Affairs_11.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:housing|18|11</guid>
-      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Housing and Urban Affairs · Report No. 11 · 18th Lok Sabha</description>
-      <category>Housing and Urban Affairs</category>
-    </item>
-    <item>
-      <title>Twenty-Eighth Report (18th Lok Sabha) of the Standing Committee on Defence on Action Taken by the Government on the Observations/Recommendations contained in the Twenty-Third Report (18th Lok Sabha) on the subject ‘Review of Sainik Schools, Rashtriya Indian Military College (RIMC) and Rashtriya Military Schools’</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Defence/18_Defence_28.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:defence|18|28</guid>
-      <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Defence · Report No. 28 · 18th Lok Sabha</description>
-      <category>Defence</category>
-    </item>
-    <item>
-      <title>Twenty-Seventh Report (18th Lok Sabha) of the Standing Committee on Defence on Action Taken by the Government on the Observations/Recommendations contained in the Twenty-Second Report (18th Lok Sabha)  on Demands for Grants of the Ministry of Defence for the year      2026-27 on ‘Defence Public Sector Undertakings, Directorate of Ordnance (Coordination and Services) – New DPSUs, Directorate General of Quality Assurance, Directorate General of Aeronautical Quality Assurance and National Cadet Corps  (Demand Nos. 20 and 21)’</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Defence/18_Defence_27.pdf?source=app</link>
-      <guid isPermaLink="false">drsc:defence|18|27</guid>
-      <pubDate>Fri, 07 Aug 2026 12:00:00 GMT</pubDate>
-      <description>Defence · Report No. 27 · 18th Lok Sabha</description>
-      <category>Defence</category>
     </item>
   </channel>
 </rss>
