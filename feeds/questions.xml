@@ -5,63 +5,9 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Starred and unstarred questions. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:26:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:59:17 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/questions.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Rajya Sabha · Session 272 · 30/12/2026 · Starred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261230_SQ3301226.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-30|STARRED</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED · Rajya Sabha</description>
-      <category>STARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Rajya Sabha · Session 272 · 30/12/2026 · Unstarred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261230_UQ301226.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-30|UNSTARRED</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED · Rajya Sabha</description>
-      <category>UNSTARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Rajya Sabha · Session 272 · 29/12/2026 · Starred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261229_SQ%2029.12.2026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-29|STARRED</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED · Rajya Sabha</description>
-      <category>STARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Rajya Sabha · Session 272 · 29/12/2026 · Unstarred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261229_UQ%2029.12.2026.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-29|UNSTARRED</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED · Rajya Sabha</description>
-      <category>UNSTARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Rajya Sabha · Session 272 · 28/12/2026 · Starred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261228_SQ28122026list.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-28|STARRED</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <description>STARRED · Rajya Sabha</description>
-      <category>STARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
-    <item>
-      <title>Rajya Sabha · Session 272 · 28/12/2026 · Unstarred</title>
-      <link>https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261228_UQ28122026list.pdf?source=rscms</link>
-      <guid isPermaLink="false">questions:rs|272|2026-12-28|UNSTARRED</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <description>UNSTARRED · Rajya Sabha</description>
-      <category>UNSTARRED</category>
-      <category>Rajya Sabha</category>
-    </item>
     <item>
       <title>Guidelines for Compensation to Farmers for Laying Transmission Lines</title>
       <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS61_hVHduF.pdf?source=lsapps</link>
@@ -499,6 +445,66 @@
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <description>UNSTARRED Q714 · Min. of MICRO, SMALL AND MEDIUM ENTERPRISES · Shri Kamakhya Prasad Tasa · Lok Sabha</description>
       <category>MICRO, SMALL AND MEDIUM ENTERPRISES</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Funds Sanctioned under PMFME Scheme</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU715_kPUbbN.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|715</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q715 · Min. of FOOD PROCESSING INDUSTRIES · Shri Pradeep Kumar Singh, Shri Anil Firojiya, Shri Jugal Kishore, Shri Krishna Prasad Tenneti, Smt. Mahima Kumari Mewar, Shri Rahul Singh Lodhi, Dr. Bhola Singh, Shri Nalin Soren, Smt. Bijuli Kalita Medhi, Dr. Nishikant Dubey, Shri Bhojraj Nag, Shri Mukeshkumar Chandrakaant Dalal, Shri Dileshwar Kamait, Shri Avimanyu Sethi · Lok Sabha</description>
+      <category>FOOD PROCESSING INDUSTRIES</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Ropeway Project in Malappuram</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU716_rWnT4h.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|716</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q716 · Min. of ROAD TRANSPORT AND HIGHWAYS · Dr. M P Abdussamad Samadani · Lok Sabha</description>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Implementation of Jal Jeevan Mission 2.0 in Thiruvananthapuram</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU717_YHo4nH.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|717</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q717 · Min. of JAL SHAKTI · Dr. Shashi Tharoor · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Expansion of Civil Aviation Infrastructure</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU718_g0KFq6.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|718</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q718 · Min. of CIVIL AVIATION · Dr. Alok Kumar Suman · Lok Sabha</description>
+      <category>CIVIL AVIATION</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>Arsenic Contamination in Groundwater in West Bengal</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU719_Oi2fL7.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|719</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q719 · Min. of JAL SHAKTI · Shri Adhikari Soumendu · Lok Sabha</description>
+      <category>JAL SHAKTI</category>
+      <category>UNSTARRED</category>
+      <category>Lok Sabha</category>
+    </item>
+    <item>
+      <title>LPG Supply and Distribution in Keralam</title>
+      <link>https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU720_iSA1gC.pdf?source=lsapps</link>
+      <guid isPermaLink="false">questions:ls|18|9|720</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UNSTARRED Q720 · Min. of PETROLEUM AND NATURAL GAS · Shri Shafi Parambil · Lok Sabha</description>
+      <category>PETROLEUM AND NATURAL GAS</category>
       <category>UNSTARRED</category>
       <category>Lok Sabha</category>
     </item>
