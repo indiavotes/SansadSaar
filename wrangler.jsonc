@@ -17,7 +17,9 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": true
+    // Only the missing-slash redirect runs the script. Static assets are free, Worker runs are
+    // billed (27 Dec 2026 invoice), so never set this to true in production.
+    "run_worker_first": ["/sansadsaar"]
   },
   "routes": [
     { "pattern": "www.indiavotes.com/sansadsaar", "zone_name": "indiavotes.com" },
