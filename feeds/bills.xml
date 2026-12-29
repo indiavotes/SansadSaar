@@ -5,9 +5,72 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Bills introduced in Parliament. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:17:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:57:49 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/bills.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Designs (Amendment) Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/design-e1228202654041PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:CVIII:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · COMMERCE AND INDUSTRY</description>
+      <category>Government</category>
+      <category>COMMERCE AND INDUSTRY</category>
+    </item>
+    <item>
+      <title>The Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:CVII:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · COMMERCE AND INDUSTRY</description>
+      <category>Government</category>
+      <category>COMMERCE AND INDUSTRY</category>
+    </item>
+    <item>
+      <title>The Railways (Amendment) Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1228202631852PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:CVI:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · RAILWAYS</description>
+      <category>Government</category>
+      <category>RAILWAYS</category>
+    </item>
+    <item>
+      <title>The Trade Marks (Amendment) Bill, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/trade-e1228202654639PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:CIX:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Rajya Sabha · COMMERCE AND INDUSTRY</description>
+      <category>Government</category>
+      <category>COMMERCE AND INDUSTRY</category>
+    </item>
+    <item>
+      <title>THE MOTOR VEHICLES (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO12282026122929PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:185:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · ROAD TRANSPORT AND HIGHWAYS</description>
+      <category>Government</category>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
+    </item>
+    <item>
+      <title>THE TOBACCO BOARD (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO12282026123225PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:184:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · COMMERCE AND INDUSTRY</description>
+      <category>Government</category>
+      <category>COMMERCE AND INDUSTRY</category>
+    </item>
+    <item>
+      <title>THE NATIONAL HIGHWAYS (AMENDMENT) BILL, 2026</title>
+      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO12282026122647PM.pdf?source=legislation</link>
+      <guid isPermaLink="false">bills:Government:183:2026</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Government · introduced in Lok Sabha · ROAD TRANSPORT AND HIGHWAYS</description>
+      <category>Government</category>
+      <category>ROAD TRANSPORT AND HIGHWAYS</category>
+    </item>
     <item>
       <title>The Prevention of Crimes (Targeted) Against Minorities Bill, 2026.</title>
       <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/96%20of%202026%20As1224202690829PM.pdf?source=legislation</link>
@@ -394,69 +457,6 @@
       <description>Private Member · introduced in Lok Sabha · ELECTRONICS AND INFORMATION TECHNOLOGY</description>
       <category>Private Member</category>
       <category>ELECTRONICS AND INFORMATION TECHNOLOGY</category>
-    </item>
-    <item>
-      <title>The Juvenile Justice (Care and Protection of Children) Amendment Bill, 2026 (Amendment of section 2).</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/19%20OF%202026%20AS1224202685316PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:19:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · WOMEN AND CHILD DEVELOPMENT</description>
-      <category>Private Member</category>
-      <category>WOMEN AND CHILD DEVELOPMENT</category>
-    </item>
-    <item>
-      <title>The Mental Healthcare (Amendment) Bill, 2025 (Amendment of section 2, etc.).</title>
-      <link>https://www.indiavotes.com/sansadsaar</link>
-      <guid isPermaLink="false">bills:Private Member:189:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · HEALTH AND FAMILY WELFARE</description>
-      <category>Private Member</category>
-      <category>HEALTH AND FAMILY WELFARE</category>
-    </item>
-    <item>
-      <title>The Code on Social Security (Amendment) Bill, 2026 (Amendment of section 2, etc.).</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/18%20OF%202026%20AS1224202684749PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:18:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · LABOUR  AND  EMPLOYMENT</description>
-      <category>Private Member</category>
-      <category>LABOUR  AND  EMPLOYMENT</category>
-    </item>
-    <item>
-      <title>The Constitution (Amendment) Bill, 2026 (Amendment of the Seventh Schedule).</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/175%20OF%202026%20AS1224202690324PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:175:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · ENVIRONMENT, FOREST AND CLIMATE CHANGE</description>
-      <category>Private Member</category>
-      <category>ENVIRONMENT, FOREST AND CLIMATE CHANGE</category>
-    </item>
-    <item>
-      <title>The Constitution (Amendment) Bill, 2026 (Amendment of articles 84 and 173).</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/174%20OF%202026%20AS1224202694840PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:174:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Private Member</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>The Constitution (Amendment) Bill, 2026 (Amendment of article 243K, etc.).</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/172%20of%202026%20TO%20BE%20AS1224202690558PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:172:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · LAW AND JUSTICE</description>
-      <category>Private Member</category>
-      <category>LAW AND JUSTICE</category>
-    </item>
-    <item>
-      <title>The Strategic Programme for Advancing National Diversity and Arts Network (SPANDAN) Bill, 2026.</title>
-      <link>https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/17%20OF%202026%20AS1224202694435PM.pdf?source=legislation</link>
-      <guid isPermaLink="false">bills:Private Member:17:2026</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Private Member · introduced in Lok Sabha · CULTURE</description>
-      <category>Private Member</category>
-      <category>CULTURE</category>
     </item>
   </channel>
 </rss>
