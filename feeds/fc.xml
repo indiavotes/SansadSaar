@@ -5,9 +5,44 @@
     <link>https://www.indiavotes.com/sansadsaar</link>
     <description>Estimates, Public Accounts and Public Undertakings committee reports. Most recent 50 items.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:57:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:49:15 GMT</lastBuildDate>
     <generator>sansadsaar feeds (scripts/gen-feeds.mjs)</generator>
     <atom:link href="https://www.indiavotes.com/sansadsaar/feeds/fc.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Promotion of Medical Tourism and Medical Value Travel with focus on Heal in India and Heal by India Initiatives</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Estimates/18_Estimates_11.pdf?source=app</link>
+      <guid isPermaLink="false">fc:estimates|18|11</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Estimates · Report No. 11 · 18th Lok Sabha</description>
+      <category>Estimates</category>
+    </item>
+    <item>
+      <title>Action Taken by the Government on the Observations/Recommendations contained in the Twenty-Ninth Report (18th Lok Sabha) on Performance Audit Report No. 20 of 2023 on Storage Management and Movement of Foodgrains by Food Corporation of India</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_39.pdf?source=app</link>
+      <guid isPermaLink="false">fc:copu|18|39</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Undertakings · Report No. 39 · 18th Lok Sabha</description>
+      <category>Public Undertakings</category>
+    </item>
+    <item>
+      <title>Action Taken by the Government on the
+Observations/Recommendations contained in the Eighteenth Report
+of the Committee on Public Undertakings (18th Lok Sabha) on
+Sagarmala Finance Corporation Limited</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_38.pdf?source=app</link>
+      <guid isPermaLink="false">fc:copu|18|38</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Undertakings · Report No. 38 · 18th Lok Sabha</description>
+      <category>Public Undertakings</category>
+    </item>
+    <item>
+      <title>Land Holding Optimization in Select CPSUs</title>
+      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_37.pdf?source=app</link>
+      <guid isPermaLink="false">fc:copu|18|37</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Public Undertakings · Report No. 37 · 18th Lok Sabha</description>
+      <category>Public Undertakings</category>
+    </item>
     <item>
       <title>Action Taken by the Government on the Observations/Recommendations of the Public Accounts Committee contained in their One Hundred and Eighth Report (Seventeenth Lok Sabha) on “Dredging Activities in Kolkata Port Trust”</title>
       <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_59.pdf?source=app</link>
@@ -397,39 +432,6 @@ NATURAL GAS SECTOR CPSUs</title>
       <pubDate>Thu, 11 Dec 2025 12:00:00 GMT</pubDate>
       <description>Public Undertakings · Report No. 20 · 18th Lok Sabha</description>
       <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>RURAL ELECTRIFICATION CORPORATION LIMITED 
-(REC LTD)</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_19.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|19</guid>
-      <pubDate>Thu, 11 Dec 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 19 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>SAGARMALA FINANCE CORPORATION LIMITED</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Undertakings/18_Public_Undertakings_18.pdf?source=app</link>
-      <guid isPermaLink="false">fc:copu|18|18</guid>
-      <pubDate>Thu, 11 Dec 2025 12:00:00 GMT</pubDate>
-      <description>Public Undertakings · Report No. 18 · 18th Lok Sabha</description>
-      <category>Public Undertakings</category>
-    </item>
-    <item>
-      <title>Implementation of Pradhan Mantri Kisan Urja Suraksha Evam Utthaan Mahabhiyan (PM-KUSUM) &amp; PM Surya Ghar : Muft Bijli Yojana</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Estimates/18_Estimates_7.pdf?source=app</link>
-      <guid isPermaLink="false">fc:estimates|18|7</guid>
-      <pubDate>Thu, 04 Dec 2025 12:00:00 GMT</pubDate>
-      <description>Estimates · Report No. 7 · 18th Lok Sabha</description>
-      <category>Estimates</category>
-    </item>
-    <item>
-      <title>&quot;Levy and Regulation of Fees, Tariffs, User Charges etc. on Public Infrastructure and other Public Utilities&quot; - MoRTH and NHAI</title>
-      <link>https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/18_Public_Accounts_33.pdf?source=app</link>
-      <guid isPermaLink="false">fc:pac|18|33</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description>Public Accounts · Report No. 33 · 18th Lok Sabha</description>
-      <category>Public Accounts</category>
     </item>
   </channel>
 </rss>
